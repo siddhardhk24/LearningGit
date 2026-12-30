@@ -30,3 +30,6 @@ test('task1', async({page})=>{
     console.log(title);
     
 })
+
+
+console.log("Hello everyone")
