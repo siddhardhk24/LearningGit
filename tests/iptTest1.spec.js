@@ -33,5 +33,4 @@ test('task1', async({page})=>{
 
 
 console.log("Hello everyone")
-
-console.log("yah Hi")
+console.log("123456789")
